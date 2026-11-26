@@ -1,0 +1,15 @@
+test_thresholds (test_cli.CLITests.test_thresholds) ... ok
+test_all_errors (test_core.CoreTests.test_all_errors) ... ok
+test_custom_scorer (test_core.CoreTests.test_custom_scorer) ... ok
+test_dataset_validation (test_core.CoreTests.test_dataset_validation) ... ok
+test_empty_report (test_core.CoreTests.test_empty_report) ... ok
+test_invalid_provider_output (test_core.CoreTests.test_invalid_provider_output) ... ok
+test_normalization (test_core.CoreTests.test_normalization) ... ok
+test_not_substring (test_core.CoreTests.test_not_substring) ... ok
+test_pass_fail_error (test_core.CoreTests.test_pass_fail_error) ... ok
+test_scorer_failure_propagates (test_core.CoreTests.test_scorer_failure_propagates) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.043s
+
+OK

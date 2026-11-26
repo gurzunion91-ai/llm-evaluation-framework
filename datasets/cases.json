@@ -1,0 +1,7 @@
+[
+  {"id":"math-01","prompt":"What is 2 + 2?","expected":"4"},
+  {"id":"python-01","prompt":"Which Python keyword defines a function?","expected":"def"},
+  {"id":"http-01","prompt":"Which HTTP status means Not Found?","expected":"404"},
+  {"id":"git-01","prompt":"Which Git command stages changes?","expected":"git add"},
+  {"id":"sql-01","prompt":"Which SQL keyword retrieves rows?","expected":"SELECT"}
+]

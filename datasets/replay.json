@@ -1,0 +1,7 @@
+{
+  "What is 2 + 2?":"4",
+  "Which Python keyword defines a function?":" DEF ",
+  "Which HTTP status means Not Found?":"404",
+  "Which Git command stages changes?":"git   add",
+  "Which SQL keyword retrieves rows?":"UPDATE"
+}
