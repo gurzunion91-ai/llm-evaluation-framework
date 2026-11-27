@@ -1,0 +1,28 @@
+test_thresholds (test_cli.CLITests.test_thresholds) ... ok
+test_all_errors (test_core.CoreTests.test_all_errors) ... ok
+test_custom_scorer (test_core.CoreTests.test_custom_scorer) ... ok
+test_dataset_validation (test_core.CoreTests.test_dataset_validation) ... ok
+test_empty_report (test_core.CoreTests.test_empty_report) ... ok
+test_invalid_provider_output (test_core.CoreTests.test_invalid_provider_output) ... ok
+test_normalization (test_core.CoreTests.test_normalization) ... ok
+test_not_substring (test_core.CoreTests.test_not_substring) ... ok
+test_pass_fail_error (test_core.CoreTests.test_pass_fail_error) ... ok
+test_scorer_failure_propagates (test_core.CoreTests.test_scorer_failure_propagates) ... ok
+test_adapters (test_providers.AdapterTests.test_adapters) ... ok
+test_invalid_json (test_providers.AdapterTests.test_invalid_json) ... ok
+test_invalid_payloads (test_providers.AdapterTests.test_invalid_payloads) ... ok
+test_missing_key (test_providers.AdapterTests.test_missing_key) ... ok
+test_status_mapping (test_providers.AdapterTests.test_status_mapping) ... ok
+test_timeout (test_providers.AdapterTests.test_timeout) ... ok
+test_truncated (test_providers.AdapterTests.test_truncated) ... ok
+test_exhaustion (test_providers.RetryTests.test_exhaustion) ... ok
+test_invalid_policy (test_providers.RetryTests.test_invalid_policy) ... ok
+test_no_retry_rate (test_providers.RetryTests.test_no_retry_rate) ... ok
+test_permanent_error (test_providers.RetryTests.test_permanent_error) ... ok
+test_recovery_and_report (test_providers.RetryTests.test_recovery_and_report) ... ok
+test_timing (test_providers.RetryTests.test_timing) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 3.862s
+
+OK

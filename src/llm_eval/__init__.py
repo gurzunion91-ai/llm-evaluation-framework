@@ -1,1 +1,1 @@
-"""Part 01: deterministic evaluation core."""
+"""Part 02: provider-agnostic evaluation."""

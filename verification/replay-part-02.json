@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "provider": "replay-v1",
+  "dataset_sha256": "84557ca41c0a5c9e535e893de7786236fe7ea7e4c0dc16ba24913d810c59d699",
+  "total": 5,
+  "pass": 4,
+  "fail": 1,
+  "error": 0,
+  "accuracy": 0.8,
+  "completed_accuracy": 0.8,
+  "mean_attempt_latency_ms": 0.004123400009348188,
+  "completion_rate": 1.0,
+  "mean_case_latency_ms": 0.004123400009348188,
+  "case_latency_p50_ms": 0.00321400000302674,
+  "case_latency_p95_ms": 0.0075929999923118885,
+  "attempt_latency_p50_ms": 0.0006989999974393868,
+  "attempt_latency_p95_ms": 0.0018650000015441037,
+  "recorded_attempts": 5,
+  "retry_count": 0,
+  "retry_success_rate": null,
+  "attempt_error_categories": {},
+  "results": [
+    {
+      "id": "math-01",
+      "status": "pass",
+      "actual": "4",
+      "expected": "4",
+      "latency_ms": 0.0075929999923118885,
+      "error_type": null,
+      "attempts": [
+        {
+          "number": 1,
+          "latency_ms": 0.0018650000015441037,
+          "category": null,
+          "http_status": null,
+          "backoff_ms": 0
+        }
+      ]
+    },
+    {
+      "id": "python-01",
+      "status": "pass",
+      "actual": " DEF ",
+      "expected": "def",
+      "latency_ms": 0.006255000016608392,
+      "error_type": null,
+      "attempts": [
+        {
+          "number": 1,
+          "latency_ms": 0.0013799999862840195,
+          "category": null,
+          "http_status": null,
+          "backoff_ms": 0
+        }
+      ]
+    },
+    {
+      "id": "http-01",
+      "status": "pass",
+      "actual": "404",
+      "expected": "404",
+      "latency_ms": 0.00321400000302674,
+      "error_type": null,
+      "attempts": [
+        {
+          "number": 1,
+          "latency_ms": 0.0006989999974393868,
+          "category": null,
+          "http_status": null,
+          "backoff_ms": 0
+        }
+      ]
+    },
+    {
+      "id": "git-01",
+      "status": "pass",
+      "actual": "git   add",
+      "expected": "git add",
+      "latency_ms": 0.001659000020026724,
+      "error_type": null,
+      "attempts": [
+        {
+          "number": 1,
+          "latency_ms": 0.0004099999841855606,
+          "category": null,
+          "http_status": null,
+          "backoff_ms": 0
+        }
+      ]
+    },
+    {
+      "id": "sql-01",
+      "status": "fail",
+      "actual": "UPDATE",
+      "expected": "SELECT",
+      "latency_ms": 0.0018960000147671963,
+      "error_type": null,
+      "attempts": [
+        {
+          "number": 1,
+          "latency_ms": 0.0001760000145623053,
+          "category": null,
+          "http_status": null,
+          "backoff_ms": 0
+        }
+      ]
+    }
+  ],
+  "configuration": {
+    "max_attempts": 3,
+    "timeout_seconds": null,
+    "max_output_tokens": null
+  }
+}

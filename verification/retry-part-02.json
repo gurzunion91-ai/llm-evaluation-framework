@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "provider": "scripted-retry-demo",
+  "dataset_sha256": "ca3aee9807b4b93d3f9d692c9639713f77062226af5cc9df66ec751435f98dcc",
+  "total": 3,
+  "pass": 1,
+  "fail": 1,
+  "error": 1,
+  "accuracy": 0.3333333333333333,
+  "completed_accuracy": 0.5,
+  "mean_attempt_latency_ms": 3.401314666670411,
+  "completion_rate": 0.6666666666666666,
+  "mean_case_latency_ms": 3.401314666670411,
+  "case_latency_p50_ms": 0.04604899999094414,
+  "case_latency_p95_ms": 10.147318000008454,
+  "attempt_latency_p50_ms": 0.004646000007824114,
+  "attempt_latency_p95_ms": 0.00623500000074273,
+  "recorded_attempts": 4,
+  "retry_count": 1,
+  "retry_success_rate": 1.0,
+  "attempt_error_categories": {
+    "rate_limit": 1,
+    "authentication": 1
+  },
+  "results": [
+    {
+      "id": "recover",
+      "status": "pass",
+      "actual": "yes",
+      "expected": "yes",
+      "latency_ms": 10.147318000008454,
+      "error_type": null,
+      "attempts": [
+        {
+          "number": 1,
+          "latency_ms": 0.00623500000074273,
+          "category": "rate_limit",
+          "http_status": 429,
+          "backoff_ms": 10.0
+        },
+        {
+          "number": 2,
+          "latency_ms": 0.005963000006659058,
+          "category": null,
+          "http_status": null,
+          "backoff_ms": 0
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "status": "fail",
+      "actual": "no",
+      "expected": "yes",
+      "latency_ms": 0.04604899999094414,
+      "error_type": null,
+      "attempts": [
+        {
+          "number": 1,
+          "latency_ms": 0.0013859999796750344,
+          "category": null,
+          "http_status": null,
+          "backoff_ms": 0
+        }
+      ]
+    },
+    {
+      "id": "broken",
+      "status": "error",
+      "actual": null,
+      "expected": "yes",
+      "latency_ms": 0.01057700001183548,
+      "error_type": "ProviderError",
+      "attempts": [
+        {
+          "number": 1,
+          "latency_ms": 0.004646000007824114,
+          "category": "authentication",
+          "http_status": 401,
+          "backoff_ms": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/part02/llm-evaluation-framework
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: llm-evaluation-framework
+  Building wheel for llm-evaluation-framework (pyproject.toml): started
+  Building wheel for llm-evaluation-framework (pyproject.toml): finished with status 'done'
+  Created wheel for llm-evaluation-framework: filename=llm_evaluation_framework-0.2.0-py3-none-any.whl size=7696 sha256=d7f336c26ccb62e885ba84dd6f0ed932434bcdd5b7201e9d04be87856648481d
+  Stored in directory: /tmp/pip-ephem-wheel-cache-yxxy5apa/wheels/ce/d3/56/8cd360c73358c84e756a01cc5f9158e940e8ec78ba34f58746
+Successfully built llm-evaluation-framework
+Installing collected packages: llm-evaluation-framework
+Successfully installed llm-evaluation-framework-0.2.0

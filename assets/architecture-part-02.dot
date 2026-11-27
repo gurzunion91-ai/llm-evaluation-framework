@@ -1,0 +1,8 @@
+digraph G {
+ graph [bgcolor="#07182c",pad="0.35",rankdir=TB,label="PART 02  |  PROVIDER-AGNOSTIC EVALUATION",labelloc=t,fontcolor="#e2e8f0",fontsize=24,fontname="DejaVu Sans",nodesep=.35,ranksep=.5];
+ node [shape=box,style="rounded,filled",fillcolor="#102c46",color="#38bdf8",fontcolor="white",fontname="DejaVu Sans",fontsize=12,margin=".2,.13"];
+ edge [color="#7dd3fc",fontcolor="#e2e8f0",fontname="DejaVu Sans",fontsize=10];
+ dataset [label="Validated dataset + fingerprint"]; engine [label="Evaluation engine\nProvider.generate(prompt) -> str"]; retry [label="Retry decorator\nBounded attempts + jitter"]; replay [label="Offline replay"]; openai [label="OpenAI\nChat Completions"]; claude [label="Anthropic\nMessages"]; gemini [label="Gemini\ngenerateContent"]; transport [label="JSON / HTTPS transport\nTimeout + error classification"]; score [label="Exact-match scorer\nPass / fail"]; telemetry [label="Attempt records\nLatency / category / backoff"]; report [label="Schema v2 JSON report\nAccuracy / completion / p50 / p95 / retries",fillcolor="#075985"];
+ dataset -> engine -> retry; retry -> {replay openai claude gemini}; {openai claude gemini} -> transport; retry -> telemetry [label="all attempts"]; engine -> score [label="valid text"]; engine -> report [label="terminal error"]; score -> report; telemetry -> report;
+ {rank=same; replay;openai;claude;gemini}
+}
